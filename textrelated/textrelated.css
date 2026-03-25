@@ -1,0 +1,15 @@
+#para1{
+	text-align:center;
+	text-align-last: center;
+	text-transform: capitalize;
+	text-indent: 20px;
+	#letter-spacing: 10px;
+	word-spacing: 20px;
+	line-height: 30px;
+
+
+}
+.heading{
+	#text-shadow:4px  7px blue;
+	text-decoration: underline wavy violet;
+}

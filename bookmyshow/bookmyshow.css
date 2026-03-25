@@ -1,0 +1,21 @@
+#img{
+	height: 33px;
+	width:100px;
+	margin-top:10px;
+	margin-left: 50px;
+}
+#text{
+	height: 30px;
+	width: 550px;
+	margin-left:20px;
+	position: relative;
+	top:-10px;
+	border-radius: 5px;
+	border: 0.5px solid #d9d8d4;
+	outline:none;
+}
+#sicon{
+	position: relative;
+	left: 250px;
+
+}

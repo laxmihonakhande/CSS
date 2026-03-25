@@ -1,0 +1,21 @@
+#head:hover{ 
+          color:red;
+        }
+
+#anchor:active{
+      color:green;
+         }
+
+input:focus{
+         background-color:orange;
+         }
+
+
+a:link{
+       color:brown;
+   }
+
+a:visited{
+        color:yellow;
+      }
+    

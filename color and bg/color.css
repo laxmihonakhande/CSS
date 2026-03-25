@@ -1,0 +1,16 @@
+h1{
+	color:green;
+}
+h1{
+	background-color: hsl(60, 33%, 62%);
+}
+body{
+	background-color:#CF8ACF;
+}
+body{
+	background-image:url("krishna.jpg");
+	background-repeat:no-repeat;
+	background-attachment:fixed;
+	background-position:center;
+	background-size:600px 600px;
+}

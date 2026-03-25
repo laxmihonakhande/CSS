@@ -1,0 +1,23 @@
+.emptydiv1{
+	height: 200px;
+	width:200px;
+	border:2px solid black;
+	border-top-left-radius: 100px;
+	border-bottom-right-radius: 100px;
+	background-image: linear-gradient(darkviolet,greenyellow);
+	margin-top: 100px;
+	margin-left:200px;
+
+
+}
+.emptydiv1:hover{
+	background-image: conic-gradient(beige,royalblue);
+	border: 3px dotted rebeccapurple;
+	transition: background-image 3s,border 4s ;
+    #transform: rotate(50deg);
+    #transform: translate(200px);
+    #transform: scale(2);
+	transform: skew(45deg);
+
+	
+}

@@ -1,0 +1,22 @@
+.container{
+	height:200px;
+	width:200px;
+	border: 2px solid black;
+	border-radius: 50%;
+	background-image:conic-gradient(red 0deg,red 45deg,green 45deg,green 90deg,yellow 90deg,yellow 135deg,pink 135deg,pink 180deg,orange 180deg,orange 225deg,brown 225deg,brown 270deg,blueviolet 270deg,blueviolet 315deg,blue 315deg,blue 360deg);
+	margin:10px;
+}
+.emptydiv{
+	height:100px;
+	width: 100px;
+	border: 2px solid black;
+	#background-image:linear-gradient(to right, blue ,red);
+	background-image:linear-gradient(to right bottom, green ,yellow,orange,blue);
+	margin:10px;
+}
+#container2{
+	height:200px;
+	width: 200px;
+	border: 2px solid black;
+	background-image: radial-gradient(circle,red,orange,green,yellow);
+}

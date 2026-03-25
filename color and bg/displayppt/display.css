@@ -1,0 +1,27 @@
+.fclass li{
+	list-style-type: none;
+	display: inline;
+	border:2px solid darkgray;
+	padding:3px;
+	margin-left: 50px;
+}
+
+.slist li{
+	list-style-type: none;
+	display:inline-block ;
+	height:20px;
+	widt:20px;
+	border:2px solid darkgray;
+	padding:3px;
+	margin:40px;
+}
+
+#fdiv b{
+	display: block;
+	border:2px solid darkgray;
+	padding:5px;
+}
+
+#fdiv .domain{
+	display: none;
+}

@@ -1,0 +1,18 @@
+li:nth-child(2)
+         { 
+         color:orange;
+           }
+.flist li:nth-child(even)
+{
+ color:red;
+}
+
+.slist li:nth-child(odd)
+{
+ color:blue;
+}
+
+.flist li:nth-child(3n)
+{ 
+color:brown;
+}

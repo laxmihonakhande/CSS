@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Employee Management UI</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background: linear-gradient(to right,#4facfe,#00f2fe);
+    margin:0;
+    padding:0;
+}
+
+/* Header */
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* Navigation */
+nav{
+    background:#333;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* Container */
+.container{
+    width:80%;
+    margin:auto;
+    margin-top:30px;
+}
+
+/* Card Design */
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 5px 15px gray;
+    margin-bottom:30px;
+}
+
+/* Form Inputs */
+input{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border-radius:5px;
+    border:1px solid gray;
+}
+
+/* Button */
+button{
+    background:#4facfe;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0077ff;
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table, th, td{
+    border:1px solid gray;
+}
+
+th{
+    background:#4facfe;
+    color:white;
+}
+
+th,td{
+    padding:10px;
+    text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Employee Management System</h1>
+</header>
+
+<nav>
+<a href="#">Dashboard</a>
+<a href="#">Add Employee</a>
+<a href="#">Employee List</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<h2>Add Employee</h2>
+
+<label>Name</label>
+<input type="text" placeholder="Enter employee name">
+
+<label>ID</label>
+<input type="text" placeholder="Enter employee id">
+
+<label>Salary</label>
+<input type="text" placeholder="Enter salary">
+
+<label>Skills</label>
+<input type="text" placeholder="Enter skills">
+
+<button>Add Employee</button>
+</div>
+
+
+<div class="card">
+<h2>Employee List</h2>
+
+<table>
+<tr>
+<th>Name</th>
+<th>ID</th>
+<th>Salary</th>
+</tr>
+
+<tr>
+<td>Rahul</td>
+<td>101</td>
+<td>50000</td>
+</tr>
+
+<tr>
+<td>Sneha</td>
+<td>102</td>
+<td>65000</td>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+#emptydiv1{
+	height:100px;
+	width:100px;
+	border:2px solid black;
+	background-color: blue;
+	margin-top: 5px;
+}
+#emptydiv1:hover{
+	background-color: red;
+	transition:background-color 3s ease, width 3s;
+	width:600px;
+}
+#emptydiv2{
+	height:100px;
+	width: 100px;
+	border: 2px solid black;
+	background-color: blue;
+	margin-top: 5px;
+}
+#emptydiv2:hover{
+	background-color: red;
+	transition:background-color 3s linear,width 3s linear ;
+	width:600px;
+}
+#emptydiv3{
+	height:100px;
+	width: 100px;
+	border: 2px solid black;
+	background-color: blue;
+	margin-top: 5px;
+}
+#emptydiv3:hover{
+	background-color: red;
+	transition:background-color 3s ease-in,width 3s ease-in ;
+	width:600px;
+}
+#emptydiv4{
+	height:100px;
+	width: 100px;
+	border: 2px solid black;
+	background-color: blue;
+	margin-top: 5px;
+}
+#emptydiv4:hover{
+	background-color: red;
+	transition:background-color 3s ease-out,width 3s ease-out ;
+	width:600px;
+
+}
+#emptydiv5{
+	height:100px;
+	width: 100px;
+	border: 2px solid black;
+	background-color: blue;
+	margin-top: 5px;
+
+
+}
+#emptydiv5:hover{
+	background-color: darkred;
+	width:600px;
+	transition:background-color 3s ease-in-out,width 3s ease-in-out;
+
+}
+
